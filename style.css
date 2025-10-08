@@ -1,0 +1,103 @@
+*,
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  background-color: #333;
+}
+
+.container {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.wrapper {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 325px;
+  color: #fff;
+}
+
+.row {
+  justify-content: center;
+  display: flex;
+  flex-direction: row;
+  margin-top: 200px;
+}
+
+.content {
+  width: 100%;
+}
+
+button {
+  border: none;
+  background-color: rgb(7, 131, 177);
+  font-size: 24px;
+  padding: 16px;
+  margin-left: 10px;
+  height: 65px;
+  color: #eaeaea;
+  font-weight: 600;
+  margin-top: 10px;
+  border-radius: 15px 30px 30px 15px;
+}
+
+button:hover {
+  cursor: pointer;
+  background-color: #222;
+  transition: 0.5s ease-in-out;
+}
+
+input {
+  border: none;
+  border-radius: 30px;
+  background-color: #555;
+  color: #f3f3f3;
+  padding: 16px;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+input:focus {
+  border: none; /* Menghilangkan border */
+  outline: none; /* Menghilangkan outline default browser */
+}
+
+#pertanyaan {
+  font-size: 1.6em;
+  font-weight: 500;
+  background-color: #222;
+  text-align: center;
+  margin: 10px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 1px 1px #f3f3f3;
+}
+
+#loaders {
+  display: none;
+  width: 85px;
+  height: 85px;
+  position: absolute;
+  border-radius: 50%;
+  border-top: 20px solid #fff;
+  border-bottom: 20px solid purple;
+  top: 50%;
+  left: 50%;
+  z-index: 9;
+  animation: 0.7s spin infinite linear;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
